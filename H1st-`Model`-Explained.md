@@ -1,1 +1,0 @@
-The H1st `Model` concept is central to the way H1st works. 
