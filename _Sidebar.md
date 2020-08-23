@@ -1,1 +1,1 @@
-a
+[What is a Model?](https://github.com/h1st-ai/h1st/wiki/H1st-Model-Explained)
