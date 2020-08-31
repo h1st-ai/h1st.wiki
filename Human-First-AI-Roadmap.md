@@ -8,16 +8,25 @@ Data Scientists shall have a structured, interactive interface to work on their 
 The `H1st` Data Science Workbench shall be runnable on both local computers as well as on the cloud.
 
 
-##  Integration of Rule-Based Logic (3Q-2020)
+## Encoding of Human Knowledge
+
+### Integration of Rule-Based Logic (3Q-2020)
 
 Data Scientists shall have the ability to wrap rule-based logic into `h1st.Model`s to be used alongside ML models in a `h1st.Graph`.
 
 
-## Integration of Fuzzy Logic Models (4Q-2020)
+### Integration of Fuzzy Logic Models (4Q-2020)
 
 Many useful statements of human knowledge cannot be stated very precisely. For example, for a commercial cooling system "when the output temperature is much higher than the setting, and the pressure is very low, there is a moderately high chance of the system having a gas leak". Fuzzy Logic helps encode such imprecise controls and judgements easily, by working with statements whose truth values are non-binary (0 or 1) but lie in a spectrum from "very likely wrong" to "very likely true".
 
 Overall, Fuzzy Logic enables users to make natural statements about data phenomena and for the system to infer the degree of truth of such statements. It is very useful because: (i) Much of human expertise can be captured in such statements, as opposed to statements with fixed numbers and absolute binary truth values; and (ii) a Fuzzy Logic system can deal well with uncertainty and a certain level of mutual contradiction among various statements.
+
+
+## Trustworthy AI
+
+## `SHAP`- and `LIME`-based Model Explainability (3Q-2020)
+
+Data Scientists shall be able to conveniently obtain global and local explanations of their Models using `SHAP` and `LIME` through built-in explainers in the `h1st.core.trust.explainers` module.
 
 
 ## Human-Generated Data
