@@ -29,10 +29,8 @@ Overall, Fuzzy Logic enables users to make natural statements about data phenome
 Data Scientists shall be able to conveniently obtain global and local explanations of their Models using `SHAP` and `LIME` through built-in explainers in the `h1st.core.trust.explainers` module.
 
 
-## Human-Generated Data
+## Human in the Loop (2021)
 
+### Human-in-the-Loop Decision Review during Scoring
 
-
-## Human-in-the-Loop Decision Review during Scoring (2021)
-
-We plan to 
+Data Scientists shall be able to conveniently get human experts' approvals of machine-generated decisions, or human-revised decisions, through an interactive display of the relevant data and machine reasoning steps.
