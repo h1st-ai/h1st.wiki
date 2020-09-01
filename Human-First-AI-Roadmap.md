@@ -1,4 +1,4 @@
-The `H1st` framework plans to provide and support an array of capabilities and tools to enable Data Scientists to conveniently integrate human knowledge in their Data Science projects.
+The `H1st` framework plans to provide and support an array of capabilities and tools to enable Data Scientists to conveniently integrate human knowledge in their Data Science projects, as well as enhance the trustworthiness of the AI solutions to human stakeholders.
 
 
 ## `H1st` Data Science Workbench (3Q-2020)
