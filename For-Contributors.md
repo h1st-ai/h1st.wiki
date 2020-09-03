@@ -28,3 +28,18 @@ If you find an issue that you are ready to work on
 * Keep discussion public and transparent via issues
 * Respect decisions from community
 
+# Step for contributors to work on pull requests
+```bash
+Visit https://github.com/h1st-ai/h1st and folk to your account
+git clone https://github.com/your-github-id/h1st
+
+cd h1st
+git checkout -b your-feature-branch-name
+git push -u origin your-feature-branch-name
+virtualenv -p python3 venv
+pip install -e .
+
+work on your implementation
+
+nose2 #make sure all unit tests passed before pushing
+```
