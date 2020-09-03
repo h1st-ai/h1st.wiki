@@ -37,6 +37,7 @@ cd h1st
 git checkout -b your-feature-branch-name
 git push -u origin your-feature-branch-name
 virtualenv -p python3 venv
+source venv/bin/activate
 pip install -e .
 
 work on your implementation
