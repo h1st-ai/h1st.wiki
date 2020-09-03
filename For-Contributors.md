@@ -29,8 +29,8 @@ If you find an issue that you are ready to work on
 * Respect decisions from community
 
 # Step for contributors to work on pull requests
+Visit https://github.com/h1st-ai/h1st and follow [this instruction](https://guides.github.com/activities/forking/) to folk to your account
 ```bash
-Visit https://github.com/h1st-ai/h1st and folk to your account
 git clone https://github.com/your-github-id/h1st
 
 cd h1st
