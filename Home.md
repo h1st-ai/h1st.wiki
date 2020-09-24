@@ -15,7 +15,7 @@ Administrative:
   * [For Contributors](https://github.com/h1st-ai/h1st/wiki/For-Contributors)
 
 Features:
-  * Graph decomposition: see [Graph-Explained](../wiki/Human-First-AI-Graph-Explained) and the [H1st Automotive Cybersecurity tutorial, chapter 3](https://h1st.ai/3.%20Using%20H1st.AI%20to%20Encode%20Human%20Insights%20as%20a%20Model%20and%20Harmonize%20Human%20+%20ML%20in%20a%20H1st.Graph.html) for discussion & example of the power of decomposition in action.
+  * Graph decomposition: see [Graph-Explained](../wiki/Human-First-AI-Graph-Explained) and the [H1st AI tutorial, chapter 3](https://h1st.ai/3.%20Using%20H1st.AI%20to%20Encode%20Human%20Insights%20as%20a%20Model%20and%20Harmonize%20Human%20+%20ML%20in%20a%20H1st.Graph.html) for discussion & example of the power of decomposition in action.
   * [Model Repository](wiki/Model-Repository)
   * Ensembling: see https://docs.h1st.ai/api/h1st.core.ensemble.html
   * Schema & Integration Testing: https://docs.h1st.ai/api/h1st.schema.html
