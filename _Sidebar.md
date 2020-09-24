@@ -1,2 +1,5 @@
 * [What is a Model?](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Model-Explained)
 * [What is a Graph?](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Graph-Explained)
+* [Why H1st?](https://h1st.ai/Introduction.html)
+* [Roadmap](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Roadmap)
+* [For Contributors](https://github.com/h1st-ai/h1st/wiki/For-Contributors)
