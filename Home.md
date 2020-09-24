@@ -6,9 +6,9 @@ The fundamentals:
   * To fully understand H1st philosophy and power, check out the [H1st Automotive Cybersecurity Tutorial](https://h1st.ai)
 
 Quick start / HelloWorld examples:
-  * [H1st rule-based Model](https://github.com/h1st-ai/h1st/tree/master/examples/HelloWorld/rule_based_model.py)
-  * [H1st ML models](https://github.com/h1st-ai/h1st/tree/master/examples/HelloWorld/ml_model.py)
-  * [H1st Graph](https://github.com/h1st-ai/h1st/tree/master/examples/HelloWorld/helloworld_graph.py)
+  * [H1st rule-based model example](https://github.com/h1st-ai/h1st/tree/master/examples/HelloWorld/rule_based_model.py)
+  * [H1st ML model example](https://github.com/h1st-ai/h1st/tree/master/examples/HelloWorld/ml_model.py)
+  * [H1st Graph example](https://github.com/h1st-ai/h1st/tree/master/examples/HelloWorld/helloworld_graph.py)
 
 Administrative:
   * [Roadmap](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Roadmap)
