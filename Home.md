@@ -1,3 +1,5 @@
+Human-First AI (H1st AI) solves the “cold-start” problem of Industrial AI: encoding human expertise to augment the lack of data, while bridging to powerful ML—based on experience building AI solutions at Panasonic: robotics predictive maintenance, cold-chain energy optimization, Gigafactory battery mfg, avionics, automotive cybersecurity, and more. 
+
 The fundamentals:
   * [What is a Model?](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Model-Explained)
   * [What is a Graph?](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Graph-Explained)
