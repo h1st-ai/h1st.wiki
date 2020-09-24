@@ -1,7 +1,7 @@
 The fundamentals:
   * [What is a Model?](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Model-Explained)
   * [What is a Graph?](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Graph-Explained)
-  * To fully understand H1st philosophy and power, check out the [H1st Automotive Cybersecurity Tutorial](https://h1st.ai).
+  * To fully understand H1st philosophy and power, check out the [H1st Automotive Cybersecurity Tutorial](https://h1st.ai)
 
 Quick start / HelloWorld examples:
   * [H1st rule-based Model](examples/HelloWorld/rule_based_model.py)
