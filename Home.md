@@ -6,7 +6,7 @@ The fundamentals:
 Quick start / HelloWorld examples:
   * [H1st rule-based Model](examples/HelloWorld/rule_based_model.py)
   * [H1st ML models](examples/HelloWorld/ml_model.py)
-  * [H1st Graph](examples/HelloWorld/helloworld_graph.py).
+  * [H1st Graph](examples/HelloWorld/helloworld_graph.py)
 
 Administrative:
   * [Roadmap](https://github.com/h1st-ai/h1st/wiki/Human-First-AI-Roadmap)
